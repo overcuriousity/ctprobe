@@ -103,7 +103,7 @@ function connect() {
   source.addEventListener('snapshot', (e) => render(JSON.parse(e.data)));
   source.addEventListener('cert', (e) => {
     const c = JSON.parse(e.data);
-    const feed = $('#feed');
+    const feed = document.getElementById('feed');
     const link = h('a', { href: '/cert?log=' + c.log + '&index=' + c.index }, c.cn || c.primary_domain || '(no name)');
     feed.prepend(h('div', {}, h('span', { class: 'tag' }, c.renewal), link, ' · ', c.issuer_cn));
     while (feed.children.length > 200) feed.lastChild.remove();

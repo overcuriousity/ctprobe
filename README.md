@@ -152,7 +152,7 @@ of the day and the answers that differ from the one before.
 
 Run the tests with `cargo test --features mock`.
 
-Every merge to `main` is released as `vYYYY.M.N`; `ctprobe --version` prints it.
+A release is cut by pushing a `vYYYY.M.N` tag that matches `Cargo.toml` and `CHANGELOG.md`; `ctprobe --version` prints it.
 
 ## License
 

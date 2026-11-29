@@ -1,6 +1,6 @@
 [package]
 name = "ctprobe"
-version = "0.0.0"
+version = "2026.11.9"
 edition = "2021"
 rust-version = "1.99"
 description = "Measures the Certificate Transparency ecosystem in real time and searches recent certificates"
