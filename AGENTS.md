@@ -24,9 +24,7 @@ https://github.com/overcuriousity/overcuriousity-dev-manifest/tree/v2026.11.3/ma
 | STK-12 | `unsafe_code = "deny"` with `#[allow]` where libc or mmap needs it. | Allowed for FFI; each allow needs a why-comment. | accepted |
 | STK-11 | `unwrap` and `expect` are not linted yet. | Not cleaned up yet. | planned |
 | VIS-02 | No contrast unit test. | Not written yet. | planned |
-| SEC-01 | The CSP lacks `manifest-src 'self'` and `worker-src 'self'`. | Being fixed. | planned |
 | SEC-10, SEC-11, SEC-12 | No Host check (421), no `trusted_proxies`, no body limit or rate limiting. | Not built yet. | planned |
-| OPS-04 | Releases are tagged by CI on every merge to main; `Cargo.toml` keeps `0.0.0`. | Being changed to deliberate tags. | planned |
 | OPS-06, OPS-09 | Releases are glibc builds without an offline bundle; `install.sh` downloads and uses sudo. | Not built yet. | planned |
 
 ## Must not change
@@ -47,3 +45,4 @@ https://github.com/overcuriousity/overcuriousity-dev-manifest/tree/v2026.11.3/ma
 - `cargo fmt --check`
 - `cargo deny check`
 - `shellcheck install.sh`
+- release: set `version` in `Cargo.toml`, add its `## [YYYY.M.N] - date` section to `CHANGELOG.md`, merge, then `git tag vYYYY.M.N && git push origin vYYYY.M.N`.

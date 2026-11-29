@@ -979,7 +979,7 @@ dependencies = [
 
 [[package]]
 name = "ctprobe"
-version = "0.0.0"
+version = "2026.11.9"
 dependencies = [
  "anyhow",
  "arrow",
