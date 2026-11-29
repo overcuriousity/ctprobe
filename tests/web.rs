@@ -214,7 +214,7 @@ async fn pages_have_csp_and_render() {
     assert!(csp.contains("default-src 'none'") && !csp.contains("unsafe"));
     assert_eq!(r.headers()["referrer-policy"], "same-origin");
     assert!(r.text().await.unwrap().contains("ctprobe"));
-    let r = reqwest::get(format!("{}/assets/uplot.min.js", a.base)).await.unwrap();
+    let r = reqwest::get(format!("{}/assets/vendor/uplot.min.js", a.base)).await.unwrap();
     assert_eq!(r.status(), 200);
     a.pipe.shutdown().await.unwrap();
 }
